@@ -1,0 +1,90 @@
+{
+  "main": {
+    "id": "main-workspace",
+    "type": "split",
+    "children": [
+      {
+        "id": "main-content",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "home-tab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-Meta/🏠 Inicio - Roadmap MCP Server.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "left-sidebar",
+    "type": "split",
+    "children": [
+      {
+        "id": "file-explorer",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "file-explorer-tab",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "right-sidebar",
+    "type": "split",
+    "children": [
+      {
+        "id": "outline-tags",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "outline-tab",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00-Meta/🏠 Inicio - Roadmap MCP Server.md"
+              }
+            }
+          },
+          {
+            "id": "tags-tab", 
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "active": "home-tab",
+  "lastOpenFiles": [
+    "00-Meta/🏠 Inicio - Roadmap MCP Server.md",
+    "01-Fundamentos/📖 01 - Introducción a MCP.md",
+    "01-Fundamentos/🔧 02 - Conceptos Básicos.md"
+  ]
+}

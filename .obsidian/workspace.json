@@ -1,0 +1,185 @@
+{
+  "main": {
+    "id": "18daf0b08ea3eca7",
+    "type": "split",
+    "children": [
+      {
+        "id": "ff117c229415628d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "619e04fbf62c47a1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "roadmap-mcp/capitulo-01-introduccion.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "capitulo-01-introduccion"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c4fa29d3fb6f3815",
+    "type": "split",
+    "children": [
+      {
+        "id": "abc040f08f515a76",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d6eadc6bb120862",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "da9b64df37ffafb6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "0954deb43e56b020",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5fb5878436b1a987",
+    "type": "split",
+    "children": [
+      {
+        "id": "40e12276bab64867",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30f80936cdee67b1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "roadmap-mcp/capitulo-01-introduccion.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de capitulo-01-introduccion"
+            }
+          },
+          {
+            "id": "7b9a7bd6fe192dfb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "roadmap-mcp/capitulo-01-introduccion.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de capitulo-01-introduccion"
+            }
+          },
+          {
+            "id": "5e1d01c47782f92d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "6858e233907e6896",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "roadmap-mcp/capitulo-01-introduccion.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de capitulo-01-introduccion"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "9d6eadc6bb120862",
+  "lastOpenFiles": [
+    "ssh-mcp-server/src/tools/ssh-tools.ts",
+    "ssh-mcp-server/src/tools/ssh-tools.ts.tmp.3238.1753054611495",
+    "ssh-mcp-server/src/utils/audit-logger.ts",
+    "ssh-mcp-server/src/utils/audit-logger.ts.tmp.3238.1753054538804",
+    "ssh-mcp-server/src/utils/security.ts",
+    "ssh-mcp-server/src/utils/security.ts.tmp.3238.1753054520109",
+    "ssh-mcp-server/src/utils/ssh-manager.ts",
+    "ssh-mcp-server/src/utils/ssh-manager.ts.tmp.3238.1753054485798",
+    "ssh-mcp-server/src/types/ssh.ts",
+    "ssh-mcp-server/src/types/ssh.ts.tmp.3238.1753054453575",
+    "ssh-mcp-server/tsconfig.json"
+  ]
+}

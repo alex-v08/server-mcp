@@ -1,0 +1,30 @@
+{
+  "legacyEditor": false,
+  "livePreview": true,
+  "defaultViewMode": "source",
+  "showLineNumber": true,
+  "spellcheck": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showFrontmatter": true,
+  "showIndentGuide": true,
+  "showInlineTitle": true,
+  "useMarkdownLinks": true,
+  "newFileLocation": "current",
+  "newFileFolderPath": "00-Meta",
+  "attachmentFolderPath": "05-Recursos/attachments",
+  "promptDelete": true,
+  "alwaysUpdateLinks": true,
+  "strictLineBreaks": false,
+  "trashOption": "local",
+  "showUnsupportedFiles": false,
+  "readableLineLength": true,
+  "communityPluginSortOrder": "download",
+  "enabledPlugins": [
+    "dataview",
+    "tag-wrangler",
+    "templater-obsidian",
+    "obsidian-git",
+    "calendar"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "ssh-admin": {
+      "command": "node",
+      "args": ["/mnt/c/Users/Alexv/workspace/mcp-server/ssh-mcp-server/dist/index.js"],
+      "env": {
+        "ENABLE_AUDIT_LOG": "true",
+        "MAX_CONNECTIONS": "5"
+      }
+    },
+    "github": {
+      "command": "node", 
+      "args": ["/mnt/c/Users/Alexv/workspace/mcp-server/github-mcp-server/dist/index.js"],
+      "env": {
+        "GITHUB_TOKEN": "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",
+        "ENABLE_AUDIT_LOG": "true"
+      }
+    }
+  }
+}
