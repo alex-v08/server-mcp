@@ -157,7 +157,7 @@ class SSHMCPServer {
             throw new Error(`Herramienta desconocida: ${name}`);
         }
       } catch (error) {
-        throw new Error(`Error ejecutando herramienta ${name}: ${error.message}`);
+        throw new Error(`Error ejecutando herramienta ${name}: ${error instanceof Error ? error.message : String(error)}`);
       }
     });
   }
@@ -208,7 +208,7 @@ class SSHMCPServer {
             throw new Error(`Recurso no encontrado: ${uri}`);
         }
       } catch (error) {
-        throw new Error(`Error leyendo recurso ${uri}: ${error.message}`);
+        throw new Error(`Error leyendo recurso ${uri}: ${error instanceof Error ? error.message : String(error)}`);
       }
     });
   }
@@ -233,7 +233,7 @@ class SSHMCPServer {
 
         switch (name) {
           case 'ssh_server_health_check': {
-            const includeProcesses = args?.includeProcesses as boolean || false;
+            const includeProcesses = Boolean(args?.includeProcesses) || false;
             const result = await SSHPrompts.generateHealthCheck(connectionId, includeProcesses);
             return {
               description: result.description,
@@ -318,7 +318,7 @@ class SSHMCPServer {
             throw new Error(`Prompt desconocido: ${name}`);
         }
       } catch (error) {
-        throw new Error(`Error generando prompt ${name}: ${error.message}`);
+        throw new Error(`Error generando prompt ${name}: ${error instanceof Error ? error.message : String(error)}`);
       }
     });
   }

@@ -29,7 +29,7 @@ export class SSHResources {
         }, null, 2)
       };
     } catch (error) {
-      throw new Error(`Error obteniendo conexiones: ${error.message}`);
+      throw new Error(`Error obteniendo conexiones: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -50,7 +50,7 @@ export class SSHResources {
         }, null, 2)
       };
     } catch (error) {
-      throw new Error(`Error obteniendo logs de auditoría: ${error.message}`);
+      throw new Error(`Error obteniendo logs de auditoría: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -70,7 +70,7 @@ export class SSHResources {
         }, null, 2)
       };
     } catch (error) {
-      throw new Error(`Error obteniendo estadísticas: ${error.message}`);
+      throw new Error(`Error obteniendo estadísticas: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -105,7 +105,7 @@ export class SSHResources {
         }, null, 2)
       };
     } catch (error) {
-      throw new Error(`Error obteniendo información de conexión: ${error.message}`);
+      throw new Error(`Error obteniendo información de conexión: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -148,7 +148,7 @@ export class SSHResources {
         text: JSON.stringify(guide, null, 2)
       };
     } catch (error) {
-      throw new Error(`Error obteniendo guía de seguridad: ${error.message}`);
+      throw new Error(`Error obteniendo guía de seguridad: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
 }

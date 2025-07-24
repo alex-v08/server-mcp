@@ -113,3 +113,18 @@ audit-stats.json
 # Testing
 test-results/
 coverage/
+
+# Sensitive files with hardcoded credentials
+change_passwords.js
+change_passwords_improved.js
+test_login.js
+claude-config.json
+
+# Screenshots from automated tests
+*.png
+password_change_*.png
+
+# Any config files with real credentials
+*config*.json
+!*config-example.json
+!*config.template.json

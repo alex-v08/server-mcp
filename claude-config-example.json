@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "ssh-admin": {
+      "command": "node",
+      "args": ["./ssh-mcp-server/dist/index.js"],
+      "env": {
+        "ENABLE_AUDIT_LOG": "true",
+        "MAX_CONNECTIONS": "5"
+      }
+    },
+    "github": {
+      "command": "node", 
+      "args": ["./github-mcp-server/dist/index.js"],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}",
+        "ENABLE_AUDIT_LOG": "true"
+      }
+    }
+  }
+}

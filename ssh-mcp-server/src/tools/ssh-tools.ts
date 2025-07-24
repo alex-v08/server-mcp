@@ -70,7 +70,7 @@ export class SSHTools {
         port: params.port,
       };
     } catch (error) {
-      throw new Error(`Error conectando SSH: ${error.message}`);
+      throw new Error(`Error conectando SSH: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -90,7 +90,7 @@ export class SSHTools {
         readOnly: SecurityValidator.isCommandRead0nly(params.command),
       };
     } catch (error) {
-      throw new Error(`Error ejecutando comando: ${error.message}`);
+      throw new Error(`Error ejecutando comando: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -143,7 +143,7 @@ export class SSHTools {
         executionTime: result.executionTime,
       };
     } catch (error) {
-      throw new Error(`Error listando archivos: ${error.message}`);
+      throw new Error(`Error listando archivos: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -187,7 +187,7 @@ export class SSHTools {
         executionTime: results.reduce((sum, r) => sum + r.executionTime, 0),
       };
     } catch (error) {
-      throw new Error(`Error obteniendo información del sistema: ${error.message}`);
+      throw new Error(`Error obteniendo información del sistema: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -214,7 +214,7 @@ export class SSHTools {
         };
       }
     } catch (error) {
-      throw new Error(`Error transfiriendo archivo: ${error.message}`);
+      throw new Error(`Error transfiriendo archivo: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -228,7 +228,7 @@ export class SSHTools {
         message: 'Conexión cerrada exitosamente',
       };
     } catch (error) {
-      throw new Error(`Error cerrando conexión: ${error.message}`);
+      throw new Error(`Error cerrando conexión: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
@@ -251,7 +251,7 @@ export class SSHTools {
         count: connections.length,
       };
     } catch (error) {
-      throw new Error(`Error listando conexiones: ${error.message}`);
+      throw new Error(`Error listando conexiones: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   
